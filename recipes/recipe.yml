@@ -77,15 +77,7 @@ modules:
           - org.gnome.Calculator
           - io.github.kolunmi.Bazaar
 
-      # 2. Repositório adicional Flatpark
-      - notify: true
-        scope: system
-        repo-url: https://dl.flatpark.org/flatpark.flatpakrepo
-        repo-name: flatpark
-        repo-title: "Flatpark"
-        install:
-          - br.jus.cnj.PJeOfficePro
-          - io.github.pedrohqb.Tessera
-      - scope: user
+    
+
 
   - type: signing
