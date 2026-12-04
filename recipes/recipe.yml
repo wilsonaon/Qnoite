@@ -39,7 +39,6 @@ modules:
         - mesa-dri-drivers.i686
 
         # Utilitários essenciais de sistema e containers
-        - distrobox
         - fastfetch
     remove:
       packages:
