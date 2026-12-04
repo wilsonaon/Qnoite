@@ -44,6 +44,7 @@ modules:
       packages:
         - kdeconnectd
         - kcalc
+        - krfb
 
   # Ativa o Homebrew no sistema
   - type: brew
