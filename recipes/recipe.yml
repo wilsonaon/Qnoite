@@ -72,7 +72,7 @@ modules:
         repo-title: "Flathub (System)"
         install:
           - org.onlyoffice.desktopeditors
-          - org.mozilla.Thunderbird
+          - org.mozilla.thunderbird
           - org.videolan.VLC
           - org.gnome.Calculator
           - io.github.kolunmi.Bazaar
