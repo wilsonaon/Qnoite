@@ -45,22 +45,39 @@ modules:
         - kdeconnectd
         - kcalc
         - krfb
+        - plasma-discover
+        - plasma-discover-notifier
 
   # Ativa o Homebrew no sistema
   - type: brew
     nofile-limits: true
     brew-analytics: false
 
-  # Flatpaks instalados automaticamente no primeiro boot via Flathub
+  # Flatpaks instalados automaticamente no primeiro boot
   - type: default-flatpaks
     configurations:
+      # 1. Repositório padrão Flathub
       - notify: true
         scope: system
+        repo-url: https://dl.flathub.org/repo/flathub.flatpakrepo
+        repo-name: flathub
+        repo-title: "Flathub (System)"
         install:
           - org.onlyoffice.desktopeditors
           - org.mozilla.Thunderbird
           - org.videolan.VLC
           - org.gnome.Calculator
+          - io.github.kolunmi.Bazaar
+
+      # 2. Repositório adicional Flatpark
+      - notify: true
+        scope: system
+        repo-url: https://dl.flatpark.org/flatpark.flatpakrepo
+        repo-name: flatpark
+        repo-title: "Flatpark"
+        # Caso queira instalar algum app direto do Flatpark no primeiro boot, liste abaixo:
+        # install:
+        #   - nome.do.pacote.Flatpark
       - scope: user
 
   - type: signing
