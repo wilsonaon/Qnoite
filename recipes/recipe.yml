@@ -46,7 +46,7 @@ modules:
         - kdeconnectd
         - kcalc
 
-  # Ativa o Homebrew no sistema (instale o topgrade depois via: brew install topgrade)
+  # Ativa o Homebrew no sistema
   - type: brew
     nofile-limits: true
     brew-analytics: false
@@ -60,6 +60,7 @@ modules:
           - org.onlyoffice.desktopeditors
           - org.mozilla.Thunderbird
           - org.videolan.VLC
+          - org.gnome.Calculator
       - scope: user
 
   - type: signing
