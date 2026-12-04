@@ -47,6 +47,8 @@ modules:
         - krfb
         - plasma-discover
         - plasma-discover-notifier
+        - htop
+        - nvtop
 
   # Ativa o Homebrew no sistema
   - type: brew
