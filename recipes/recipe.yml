@@ -17,12 +17,10 @@ modules:
     repos:
       files:
         - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
-      
     install:
       packages:
         # Navegadores (repositórios oficiais)
         - brave-browser
-       
 
         # Aplicativos KDE adicionados
         - kate
@@ -52,7 +50,7 @@ modules:
         - htop
         - nvtop
 
-  #Plymouth tmea inicio
+  # Plymouth tema inicio
   - type: script
     snippets:
       - "plymouth-set-default-theme spinner"
@@ -63,23 +61,17 @@ modules:
     nofile-limits: true
     brew-analytics: false
 
-# Flatpaks instalados automaticamente no primeiro boot
+  # Flatpaks instalados automaticamente no primeiro boot
   - type: default-flatpaks
     configurations:
       # 1. Repositório padrão Flathub
       - notify: true
         scope: system
-        repo-url: https://dl.flathub.org/repo/flathub.flatpakrepo
-        repo-name: flathub
-        repo-title: "Flathub (System)"
         install:
           - org.onlyoffice.desktopeditors
           - org.mozilla.thunderbird
           - org.videolan.VLC
           - org.gnome.Calculator
           - io.github.kolunmi.Bazaar
-
-    
-
 
   - type: signing
